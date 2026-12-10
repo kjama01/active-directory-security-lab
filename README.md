@@ -1,2 +1,45 @@
-# active-directory-security-lab
-Hands-on Active Directory security lab focused on domain deployment, Group Policy, security hardening, Splunk SIEM integration, Active Directory event log analysis, and threat detection.
+
+# Active Directory Security Lab
+
+## Project Overview
+
+This project focuses on designing, deploying, securing, and monitoring an Active Directory environment within a virtualized home lab.
+
+It extends my previous [SOC Home Lab - Splunk SIEM](https://github.com/kjama01/soc-splunk-lab) project by introducing a Windows Server domain controller into the existing infrastructure.
+
+The primary goal is to gain hands-on experience in Active Directory administration, security configuration, hardening, Windows event log analysis, and domain threat detection using Splunk SIEM.
+
+## Lab Architecture
+
+- **Hypervisor:** VMware Workstation Pro
+- **Network:** VMnet8 - NAT
+- **Domain Controller:** Windows Server 2025
+- **Endpoint:** Windows 11
+- **SIEM Server:** Ubuntu Server - Splunk Enterprise
+
+## Project Objectives
+
+- Active Directory Domain Services deployment
+- Domain workstation integration
+- Organizational Units, users, and security groups
+- Group Policy configuration
+- Identity and access management
+- Centralized security and audit policies
+- Active Directory security assessment
+- Security hardening
+- Splunk SIEM integration
+- Active Directory event log analysis
+- Domain security monitoring and threat detection
+
+## Project Documentation
+
+| Stage | Documentation |
+|---|---|
+| 01 | [Active Directory Infrastructure Setup](docs/01-infrastructure-setup.md) |
+| 02 | [Active Directory Deployment](docs/02-active-directory-deployment.md) |
+
+Additional stages will be documented as the project progresses.
+
+## Author
+
+Kyjama
