@@ -99,6 +99,8 @@ The akot account, a member of Global_HR, was used to verify access restrictions.
 
 The user attempted to access the same network share and was denied access.
 
+![Unauthorized Access](../screenshots/04-organization-structure/08-unauthorized-access.png)
+
 The results confirmed that access to the shared resource was controlled through security group membership.
 
 ## Outcome
