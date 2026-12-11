@@ -11,7 +11,7 @@ Organizational Units were created to organize domain objects, separate departmen
 
 The following organizational structure was implemented:
 
-![Organizational Structure](../screenshots/04-organizational-structure/01-organization-structure.png)
+![Organizational Structure](../screenshots/04-organization-structure/01-organization-structure.png)
 
 The existing SOC-WIN11-01 workstation was moved from the default Computers container to the Computers OU inside Company OU.
 
@@ -28,7 +28,7 @@ Six standard domain user accounts were created and assigned to their departmenta
 | Michał Kowalczyk | mkowalczyk | Finance |
 | Ala Kot | akot | Marketing |
 
-![Domain User Accounts](../screenshots/04-organizational-structure/02-domain-users.png)
+![Domain User Accounts](../screenshots/04-organization-structure/02-domain-users.png)
 
 ## Security Groups
 
@@ -43,7 +43,7 @@ Global security groups were created to manage departmental membership.
 
 Users were assigned to the appropriate security groups based on their departments.
 
-![Security Group Membership](../screenshots/04-organizational-structure/03-security-group-membership.png)
+![Security Group Membership](../screenshots/04-organization-structure/03-security-group-membership.png)
 
 ## Domain User Verification
 
@@ -54,7 +54,7 @@ whoami
 whoami /groups
 ```
 
-![Domain User Verification](../screenshots/04-organizational-structure/04-domain-user-verification.png)
+![Domain User Verification](../screenshots/04-organization-structure/04-domain-user-verification.png)
 
 ## AGDLP Access Control Model
 
@@ -62,7 +62,7 @@ The AGDLP model was implemented to separate user accounts, organizational groups
 
 A domain local security group named IT_Files was created, and the Global_IT global security group was added as a member.
 
-![Security Groups](../screenshots/04-organizational-structure/05-security-groups.png)
+![Security Groups](../screenshots/04-organization-structure/05-security-groups.png)
 
 ## Resource and Permission Configuration
 
@@ -78,8 +78,8 @@ A temporary network share was created to validate group-based access control.
 
 Inherited NTFS permissions were adjusted to restrict access to authorized users while retaining administrative and system permissions.
 
-![NTFS Permissions](../screenshots/04-organizational-structure/06-it-files-ntfs-permissions.png)
-![Share Permissions](../screenshots/04-organizational-structure/06-it-files-share-permissions.png)
+![NTFS Permissions](../screenshots/04-organization-structure/06-it-files-ntfs-permissions.png)
+![Share Permissions](../screenshots/04-organization-structure/06-it-files-share-permissions.png)
 
 The network share was hosted on the domain controller for laboratory testing purposes. In a production environment, a dedicated file server would be preferable.
 
@@ -91,7 +91,7 @@ The jnowak account, a member of Global_IT, was used to verify access to the shar
 
 The user successfully accessed the network share and created a test file.
 
-![Authorized Access](../screenshots/04-organizational-structure/07-authorized-access.png)
+![Authorized Access](../screenshots/04-organization-structure/07-authorized-access.png)
 
 ### Unauthorized Access
 
@@ -99,7 +99,7 @@ The akot account, a member of Global_HR, was used to verify access restrictions.
 
 The user attempted to access the same network share and was denied access.
 
-![Unauthorized Access](../screenshots/04-organizational-structure/08-unauthorized-access.png)
+![Unauthorized Access](../screenshots/04-organization-structure/08-unauthorized-access.png)
 
 The results confirmed that access to the shared resource was controlled through security group membership.
 
