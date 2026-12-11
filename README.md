@@ -37,6 +37,7 @@ The primary goal is to gain hands-on experience in Active Directory administrati
 |---|---|
 | 01 | [Active Directory Infrastructure Setup](docs/01-infrastructure-setup.md) |
 | 02 | [Active Directory Deployment](docs/02-active-directory-deployment.md) |
+| 03 | [Domain Join](docs/03-domain-join.md) |
 
 Additional stages will be documented as the project progresses.
 
