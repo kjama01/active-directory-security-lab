@@ -30,7 +30,7 @@ Domain membership was verified through the Computer Name tab in System Propertie
 
 Active Directory Users and Computers was used to verify that the endpoint was succesfully registered in the domain.
 
-![Domain Computer Object](../screenshots/03-domain-join/02-domain-computer-object.png)
+![Domain Computer Object](../screenshots/03-domain-join/02-domain-computers.png)
 
 ## Outcome
 
