@@ -39,6 +39,7 @@ The primary goal is to gain hands-on experience in Active Directory administrati
 | 02 | [Active Directory Deployment](docs/02-active-directory-deployment.md) |
 | 03 | [Domain Join](docs/03-domain-join.md) |
 | 04 | [Organizational Structure & Access Management](docs/04-organization-structure.md) |
+| 05 | [Group Policy & Audit Configuration](docs/05-group-policy-configuration.md) |
 
 Additional stages will be documented as the project progresses.
 
