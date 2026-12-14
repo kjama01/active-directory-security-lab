@@ -25,11 +25,14 @@ The primary goal is to gain hands-on experience in Active Directory administrati
 - Group Policy configuration
 - Identity and access management
 - Centralized security and audit policies
-- Active Directory security assessment
-- Security hardening
+- DNS and DHCP administration
+- Administrative account separation and delegation of control
+- Windows LAPS and local administrator management
+- Active Directory security hardening
+- AD CS, LDAP signing, and LDAPS
+- Backup and recovery
 - Splunk SIEM integration
-- Active Directory event log analysis
-- Domain security monitoring and threat detection
+- Active Directory security monitoring, event log analysis, and threat detection
 
 ## Project Documentation
 
