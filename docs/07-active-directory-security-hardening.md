@@ -21,7 +21,7 @@ A dedicated Helpdesk account was created to separate administrative tasks from d
 
 The account was not added to Domain Admins. Administrative permissions were assigned through security group membership following the principle of least privilege.
 
-![Helpdesk Account Membership](../screenshots/07-active-directory-security-hardening/01-helpdesk-account-membership.png)
+![Helpdesk Account Membership](../screenshots/07-active-directory-security-hardening/01-helpdesk-account-memership.png)
 
 ## Delegation of Control
 
@@ -150,7 +150,7 @@ Access to the managed local administrator password was tested using the helpdesk
 
 The account was unable to retrieve the LAPS password, confirming that the delegated Helpdesk permissions did not provide access to local administrator credentials stored in Active Directory.
 
-![LAPS Unauthorized Access](../screenshots/07-active-directory-security-hardening/13-laps-helpdesk-admin-unauthorized-access.png)
+![LAPS Unauthorized Access](../screenshots/07-active-directory-security-hardening/13-laps-helpdesk-admin-unathorized-access.png)
 
 ## Centralized Local Administrator Management
 
@@ -247,7 +247,7 @@ A certificate issued by the internal certification authority was installed on th
 
 The certificate allows clients to verify the identity of the domain controller when establishing a TLS connection.
 
-![Domain Controller Certificate](../screenshots/07-active-directory-security-hardening/19-domain-controller-certification.png)
+![Domain Controller Certificate](../screenshots/07-active-directory-security-hardening/19-domain-controller-certifiaction.png)
 
 ## LDAPS Verification
 
