@@ -47,8 +47,7 @@ The primary goal is to gain hands-on experience in Active Directory administrati
 | 07 | [Active Directory Security & Hardening](docs/07-active-directory-security-hardening.md) |
 | 08 | [Backup & Recovery](docs/08-backup-recovery.md) |
 | 09 | [Splunk SIEM Integration](docs/09-splunk-siem-integration.md) |
-
-Additional stages will be documented as the project progresses.
+| 10 | [AD Security Scenarios & Detection](docs/10-ad-security-scenarios-detection.md) |
 
 ## Author
 
