@@ -45,6 +45,7 @@ The primary goal is to gain hands-on experience in Active Directory administrati
 | 05 | [Group Policy & Audit Configuration](docs/05-group-policy-configuration.md) |
 | 06 | [DNS & DHCP Administration](docs/06-dns-dhcp-administration.md) |
 | 07 | [Active Directory Security & Hardening](docs/07-active-directory-security-hardening.md) |
+| 08 | [Backup & Recovery](docs/08-backup-recovery.md) |
 
 Additional stages will be documented as the project progresses.
 
